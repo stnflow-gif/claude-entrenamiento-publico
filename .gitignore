@@ -1,0 +1,9 @@
+# Nunca claves en este repo
+*.local
+*.local.*
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secretos*

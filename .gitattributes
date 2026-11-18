@@ -1,0 +1,3 @@
+# Guardar y bajar todo tal cual: sin convertir saltos de linea.
+# Si git los pasa a CRLF, los .sh de las skills (ej: el hook de watch) se rompen en bash.
+* -text
